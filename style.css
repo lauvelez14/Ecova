@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.header{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    background: #1b5e20;
+    color: white;
+    padding: 15px 40px;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+}
+
+.btn{
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+.green{
+    background: #4caf50;
+    color: white;
+}
+
+.light{
+    background: white;
+}
+
+/* HERO */
+.hero{
+    height: 90vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("https://thumbs.dreamstime.com/b/ciervo-de-pie-en-el-bosque-durante-la-lluvia-435921499.jpg") center/cover;
+
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+    color: white;
+}
+
+.hero-text h1{
+    font-size: 60px;
+}
+
+.features{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 10px;
+    margin-top: -40px;
+    padding: 20px;
+}
+
+.card{
+    background: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.card.active{
+    background: #4caf50;
+    color: white;
+}
+
+.donation{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    padding: 60px;
+    gap: 30px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvuv_ShAOho25_6kn_4aGI5ZsYDHDZLDgnTA&s") center/cover;
+
+    color: white;
+}
+
+.progress-bar{
+    width: 100%;
+    height: 10px;
+    background: gray;
+    margin-top: 10px;
+}
+
+.progress{
+    width: 70%;
+    height: 100%;
+    background: #4caf50;
+}
+
+.donation-box{
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+}
+
+.amounts{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.projects{
+    padding: 50px;
+    text-align: center;
+}
+
+.grid-projects{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 220px));
+    gap: 15px;
+    justify-content: center;
+}
+
+.project{
+    height: 500px;
+    width: 40%; 
+    
+    display: flex;
+    align-items: end;
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 10px;
+}
+
+.p1{
+    background-image: url("https://img.freepik.com/free-photo/beautiful-shot-forest-with-green-trees-yellow-leaves-ground-sunny-day_181624-1946.jpg?semt=ais_hybrid&w=740&q=80");
+}
+.p2{
+    background-image: url("https://ridwaste.co.uk/wp-content/uploads/2023/09/recycling-2.jpg");
+}
+.p3{
+    background-image: url("https://www.solyndra.com/wp-content/uploads/2019/11/How-To-Combine-Wind-Turbine-And-Solar-Panels-Wiring-scaled.jpg");
+}
+.p4{
+    background-image: url("https://cdn0.expertoanimal.com/es/posts/1/3/2/que_comen_los_osos_polares_21231_orig.jpg");
+}
